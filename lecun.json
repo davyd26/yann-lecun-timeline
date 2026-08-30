@@ -1,0 +1,121 @@
+{
+	"title": {
+		"media": {
+			"url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Yann_LeCun_-_2018_%28cropped%29.jpg",
+			"caption": "Yann LeCun en 2018, l'année de son travail récompensé par le Turing Award.",
+			"credit": "Wikimedia Commons, CC BY-SA"
+		},
+		"text": {
+			"headline": "Yann LeCun<br/>Des réseaux convolutifs aux modèles du monde",
+			"text": "<p>De la thèse sur la rétropropagation à Paris dans les années 1980 jusqu'au lancement d'AMI Labs en 2025, le parcours d'un des trois « parrains du deep learning » et de l'invention du réseau de neurones convolutif (CNN).</p>"
+		}
+	},
+	"events": [
+		{
+			"start_date": { "year": "1960", "month": "7", "day": "8" },
+			"text": {
+				"headline": "Naissance",
+				"text": "<p>Yann LeCun naît à Soisy-sous-Montmorency, en France.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "1983" },
+			"text": {
+				"headline": "Diplôme d'ingénieur",
+				"text": "<p>Il obtient son diplôme d'ingénieur à l'ESIEE Paris.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "1987" },
+			"text": {
+				"headline": "Doctorat sur la rétropropagation",
+				"text": "<p>Doctorat en informatique à l'Université Pierre et Marie Curie (Paris VI), sur les modèles connexionnistes et une forme précoce de l'algorithme de rétropropagation pour entraîner les réseaux de neurones.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "1988" },
+			"text": {
+				"headline": "Bell Labs",
+				"text": "<p>Après un postdoctorat auprès de Geoffrey Hinton à l'université de Toronto, LeCun rejoint AT&T Bell Labs.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=FwFduRA_L6Q",
+				"caption": "Démonstration du premier réseau de neurones convolutif reconnaissant des chiffres manuscrits.",
+				"credit": "Yann LeCun / AT&T Bell Labs"
+			},
+			"start_date": { "year": "1989" },
+			"text": {
+				"headline": "Premier réseau convolutif (CNN)",
+				"text": "<p>LeCun démontre le premier réseau de neurones convolutif (précurseur de LeNet) capable de reconnaître des chiffres manuscrits — la base de la vision par ordinateur moderne.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "1998" },
+			"text": {
+				"headline": "LeNet-5",
+				"text": "<p>Publication de « Gradient-Based Learning Applied to Document Recognition » et de LeNet-5. Le système sera déployé pour lire des millions de chèques bancaires par jour aux États-Unis.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "2003" },
+			"text": {
+				"headline": "Professeur à NYU",
+				"text": "<p>LeCun rejoint l'université de New York (NYU) comme professeur et devient directeur fondateur du NYU Center for Data Science.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "2013", "month": "12" },
+			"text": {
+				"headline": "Fondation de FAIR chez Facebook",
+				"text": "<p>Facebook recrute LeCun pour créer et diriger le Facebook AI Research (FAIR), tout en gardant son poste à NYU.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=psl1wY2V-L0",
+				"caption": "Conférence du Turing Award de Yann LeCun, « The Deep Learning Revolution: The Sequel ».",
+				"credit": "ACM"
+			},
+			"start_date": { "year": "2019" },
+			"text": {
+				"headline": "Prix Turing",
+				"text": "<p>LeCun reçoit l'ACM A.M. Turing Award avec Geoffrey Hinton et Yoshua Bengio pour leurs travaux fondateurs sur le deep learning — les trois sont surnommés les « parrains du deep learning ».</p>"
+			}
+		},
+		{
+			"start_date": { "year": "2023" },
+			"text": {
+				"headline": "Scepticisme sur les LLM, pari sur JEPA",
+				"text": "<p>Chief AI Scientist chez Meta, LeCun défend publiquement l'idée que les grands modèles de langage seuls ne mèneront pas à une intelligence artificielle générale, et développe l'architecture JEPA (Joint Embedding Predictive Architecture) pour des « modèles du monde ».</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Yann_LeCun_-_2025_%28cropped%29.jpg",
+				"caption": "Yann LeCun lors de la conférence IP Paris « AI, Science and Society » à l'École polytechnique, février 2025.",
+				"credit": "Wikimedia Commons, CC BY-SA"
+			},
+			"start_date": { "year": "2025", "month": "11" },
+			"text": {
+				"headline": "Départ de Meta",
+				"text": "<p>Après 12 ans, LeCun quitte Meta suite à des désaccords sur l'orientation de la recherche, notamment le virage de l'entreprise vers les LLM commerciaux.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "2025", "month": "12" },
+			"text": {
+				"headline": "Cofondation d'AMI Labs",
+				"text": "<p>LeCun cofonde AMI Labs (Advanced Machine Intelligence) avec Alex LeBrun, basé à Paris avec des bureaux à New York, Montréal et Singapour. LeCun en est président exécutif, LeBrun en est directeur général. L'entreprise développe des « modèles du monde » basés sur JEPA.</p>"
+			}
+		},
+		{
+			"start_date": { "year": "2026", "month": "3", "day": "10" },
+			"text": {
+				"headline": "Levée de fonds record",
+				"text": "<p>AMI Labs annonce une levée de fonds de 1,03 milliard de dollars en amorçage, à une valorisation pré-money de 3,5 milliards de dollars — l'un des plus gros tours de table \"seed\" jamais réalisés.</p>"
+			}
+		}
+	]
+}
